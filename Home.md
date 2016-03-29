@@ -32,3 +32,18 @@ Rotate
 {
 }
 ~~~
+
+---
+### 【フォルダの構成】
+**Resources：Prefabや素材を入れる<br>**
+**Scripts：スクリプトを入れる<br>**
+**Plugins：dllを入れる<br>**
+**Editor：UnityEditorを拡張するスクリプト、dllを入れる<br>**
+**Scenes：シーンを入れる<br>**
+**<br>**
+**Resources<br>**
+ **-Bird(シーンの名前でなく、オブジェクト名でフォルダを作成する)<br>**
+  　**-Prefabs：プレハブを入れる<br>**
+  　**-Model：fbxを入れる<br>**
+  　**-Animations：アニメーションを入れる<br>**
+  　**-Materials：マテリアルを入れる<br>**
